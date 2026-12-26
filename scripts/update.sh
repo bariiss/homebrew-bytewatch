@@ -5,11 +5,13 @@ cd "$(dirname "$0")/.."
 
 repo=bariiss/bytewatch
 tag=${1:-}
-if [[ -z "${tag}" ]]; then
+if [[ -z "${tag}" ]]
+then
   tag=$(gh release view --repo "${repo}" --json tagName --jq .tagName)
 fi
 # These values end up in Ruby code, so accept nothing unexpected.
-if ! [[ "${tag}" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+if ! [[ "${tag}" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+then
   echo "unexpected release tag" >&2
   exit 1
 fi
@@ -20,7 +22,8 @@ read_sum()
 {
   local value
   value=$(awk -v file="bytewatch-$1.tar.gz" '$2 == file { print $1 }' <<<"${sums}")
-  if ! [[ "${value}" =~ ^[0-9a-f]{64}$ ]]; then
+  if ! [[ "${value}" =~ ^[0-9a-f]{64}$ ]]
+  then
     echo "no valid checksum for $1 in ${tag}" >&2
     exit 1
   fi
