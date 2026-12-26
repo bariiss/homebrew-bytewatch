@@ -1,4 +1,8 @@
-# Homebrew tap for Bytewatch
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bariiss/bytewatch/main/docs/icon.png" alt="Bytewatch logo: an eye made of eight bars" width="112">
+</p>
+
+<h1 align="center">Homebrew tap for Bytewatch</h1>
 
 [Bytewatch](https://github.com/bariiss/bytewatch) shows which apps are using
 your network, live.
