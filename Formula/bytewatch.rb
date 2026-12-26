@@ -49,6 +49,7 @@ class Bytewatch < Formula
       <<~EOS
         For full per-app data, allow Bytewatch to read packet headers:
           sudo setcap cap_net_raw,cap_dac_read_search,cap_sys_ptrace+ep "#{opt_bin}/bytewatch"
+        Everyone who can run it then sees which apps use the network.
         Repeat this after each upgrade.
       EOS
     end
