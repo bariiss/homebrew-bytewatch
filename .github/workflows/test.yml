@@ -18,13 +18,8 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v7
+      # Also checks out this tap.
       - uses: Homebrew/actions/setup-homebrew@main
-      - run: |
-          tap="$(brew --repository)/Library/Taps/bariiss/homebrew-bytewatch"
-          mkdir -p "$(dirname "$tap")"
-          rm -rf "$tap"
-          cp -R "$GITHUB_WORKSPACE" "$tap"
       - run: brew style bariiss/bytewatch
       - run: brew install bariiss/bytewatch/bytewatch
       - run: brew test bariiss/bytewatch/bytewatch
