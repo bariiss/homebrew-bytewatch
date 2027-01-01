@@ -2,28 +2,28 @@
 class Bytewatch < Formula
   desc "See which apps are using your network, live"
   homepage "https://github.com/bariiss/bytewatch"
-  version "0.17.1"
+  version "0.18.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bariiss/bytewatch/releases/download/v0.17.1/bytewatch-aarch64-apple-darwin.tar.gz"
-      sha256 "99a551ec4bc86a52a5bb7034acb22a8d2f0e00172998989c8a76f15dea285518"
+      url "https://github.com/bariiss/bytewatch/releases/download/v0.18.0/bytewatch-aarch64-apple-darwin.tar.gz"
+      sha256 "1ecf0600621a8bf0f11e28e994bad21f28213b82fa0b780c653631f8302a4cf1"
     end
     on_intel do
-      url "https://github.com/bariiss/bytewatch/releases/download/v0.17.1/bytewatch-x86_64-apple-darwin.tar.gz"
-      sha256 "71a6998dae77e8586cce8ae8fed10306a22734db1985210accf60e83a0e0b4e2"
+      url "https://github.com/bariiss/bytewatch/releases/download/v0.18.0/bytewatch-x86_64-apple-darwin.tar.gz"
+      sha256 "642adaeb4287a29ff47495df20c3da537140997c7ff9f00ff14cd3e076389678"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bariiss/bytewatch/releases/download/v0.17.1/bytewatch-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b16c8427c1fd670ae4ca18d71c1fd2cd886eeab08af744f0274006460fc9ffba"
+      url "https://github.com/bariiss/bytewatch/releases/download/v0.18.0/bytewatch-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "913c4638ed226c17c0163cd22ebebfde9ade1ba5e4596ca43d453617e6abd7c2"
     end
     on_intel do
-      url "https://github.com/bariiss/bytewatch/releases/download/v0.17.1/bytewatch-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "73409bd53df037d0e67fe01aa16f6b7280b1f35b62ecfe722f7c7c5ac8807c30"
+      url "https://github.com/bariiss/bytewatch/releases/download/v0.18.0/bytewatch-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "83d299aa82976d346a71e289db91d3ce46c7aac90814e6962dd5d0f04bd02a3b"
     end
   end
 
